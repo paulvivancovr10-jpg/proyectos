@@ -1,0 +1,47 @@
+body {
+    background-color: rgb(104, 14, 14);
+}
+
+h1 {
+    color: blue;
+    margin: 0.38rem;
+    line-height: 2;
+    font-size: clamp(1.8rem, 4vw, 4rem);
+    text-align: center;
+}
+
+h2 {
+    color: aqua;
+    margin: 8px;
+    text-align: center;
+}
+
+h3 {
+    color: red;
+    margin: 0.70rem;
+    text-align: center;
+}
+
+portada {
+    width: 400px;
+    background-color: blueviolet;
+}
+
+p {
+    color: rgb(20, 206, 20);
+    display: grid
+}
+
+button {
+    border-radius: 15px;
+    background-color: blue;
+    color: white;
+}
+
+img {
+    width: 200px;
+    margin-top: 40px;
+    height: auto;
+    border-radius: 10px;
+    ;
+}
